@@ -1,0 +1,45 @@
+/** The contacts module's words. English is the key; add a language by adding its dictionary. */
+import { makeT } from "@/lib/i18n";
+
+export const t = makeT({
+  ru: {
+    "{n} of these came from your mail, so there is something to start with. You can remove them.": "{n} из них — из вашей почты, чтобы было с чего начать. Их можно убрать.",
+    "Remove these": "Убрать эти данные",
+    "Remove the clients from your mail?": "Убрать клиентов из почты?",
+    "Only the {n} that came from your mail. Everyone you added yourself stays.": "Только {n} из почты. Всё, что вы добавили сами, останется.",
+    Remove: "Убрать",
+    "Removed {n}": "Убрано: {n}",
+    "Start with the people you already write to — Apiway found them in your mail. You can remove them later.":
+      "Начните с людей, с которыми уже переписываетесь, — Apiway нашёл их в вашей почте. Потом их можно убрать.",
+    "Added {n} from your mail": "Добавлено из почты: {n}",
+    "Nothing new in your mail yet": "В почте пока нет новых",
+    "Bringing them in…": "Переношу…",
+    "Bring them in": "Перенести",
+    "From your mail": "Из вашей почты",
+    "to start the client list with the people you already write to": "чтобы начать список клиентов с тех, с кем вы уже переписываетесь",
+    "Apiway asked you for permission — open this app in App Factory, tap Allow, and press the button again.":
+      "Apiway спросил у вас разрешение — откройте эту апку в App Factory, нажмите «Разрешить» и нажмите кнопку ещё раз.",
+    "Apiway is not reachable right now.": "Apiway сейчас недоступен.",
+    "Added by hand": "Добавлен вручную",
+    Name: "Имя",
+    Responsible: "Ответственный",
+    Nobody: "Никто",
+    "Anyone responsible": "Любой ответственный",
+    "{field}: any": "{field}: все",
+    "Delete {name}?": "Удалить «{name}»?",
+    "Delete {count} {clients}?": "Удалить выбранное ({count})?",
+    "Their history goes too. This cannot be undone.": "История тоже удалится. Отменить это нельзя.",
+    "Select all": "Выбрать все",
+    "Select {name}": "Выбрать «{name}»",
+    Added: "Добавлен",
+    "Nobody matches this search.": "Никого не нашлось.",
+    "No {clients} yet. Add the first one with the button at the top.": "Пока пусто. Добавьте первую запись кнопкой вверху.",
+    "Showing the newest {shown} of {total}. Search to find the rest.": "Показаны последние {shown} из {total}. Остальных найдёт поиск.",
+    "Deleted: {count}": "Удалено: {count}",
+    "Selected: {count}": "Выбрано: {count}",
+    "Set responsible": "Назначить ответственного",
+    "Clear selection": "Снять выделение",
+    "Nothing else is known yet — add details with Edit.": "Больше ничего не известно — добавьте данные через «Изменить».",
+    "This {client} was deleted or never existed.": "Такой записи нет — её удалили или её не было.",
+  },
+});
